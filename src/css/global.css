@@ -1,0 +1,91 @@
+@import url(/src/css/global.css);
+@import url(/src/css/design_system.css);
+@import url('https://fonts.googleapis.com/css2?family=Carter+One&family=Permanent+Marker&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Aldrich&display=swap');
+
+.header-title {
+    background-color: var(--color-header);
+    color: var(--color-text-title);
+    height: 10vh;
+    text-align: center;
+    font-family: "Carter One";
+}
+
+.header-title__description {
+    margin-top: 10px;
+}
+
+.main-content {
+    max-width: 110rem;
+    margin: 10px;
+}
+
+.main-title {
+    font-size: var(--font-size-grande);
+    margin: 0 20px;
+    font-family: "Aldrich";
+    color: #6200ff;
+}
+
+.main-text {
+    font-size: var(--font-size);
+    margin: 0 25px;
+    font-family: "Aldrich";
+}
+
+.table-filmes {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px 60px;
+}
+
+.table-filmes__title {
+    font-size: var(--font-size-medio);
+    color: var(--color-header);
+    text-align: left;
+    font-family: "Aldrich";
+}
+
+.table-filmes__header {
+    background-color: var(--color-header-table);
+    color: var(--color-header);
+    font-size: var(--font-size-medio);
+    font-family: "Aldrich";
+}
+
+.table-filmes__header th,
+.table-filmes__body td {
+    padding: 14px 16px;
+    border: 1px solid var(--color-header);
+    text-align: center;
+}
+
+
+.table-filmes__img {
+    width: 150px;
+}
+
+.table-filmes__video {
+    height: 200px;
+    width: auto;
+
+}
+
+.table-filmes__mega {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px 60px;
+}
+
+.table-filmes__atores {
+    width: 200px;
+}
+
+.table-filmes-mega__video {
+    height: 200px;
+    width: auto;
+}
+
+body {
+    background-color: azure;
+}

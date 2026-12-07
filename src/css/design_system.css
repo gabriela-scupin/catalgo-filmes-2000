@@ -1,0 +1,11 @@
+:root {
+    --color-header: #0B132B;
+    --color-header-table: #00D4FF;
+    --color-text-b: #F4F7FA;
+    --color-text-title: #2affff;
+    --color-border: #C5CCD6;
+
+    --font-size-medio: 20px;
+    --font-size-grande: 30px;
+    --font-size: 18px;
+}
